@@ -1,0 +1,283 @@
+{
+  "id": "5a25bc17-9583-4b58-930f-9fa3d491600a",
+  "code": "4B4SM2",
+  "name": "Horizon Bay City Hotel",
+  "slug": "horizon-bay-city-hotel                            ",
+  "type": "STANDALONE",
+  "apkName": "Horizon Bay",
+  "parentGroupId": null,
+  "createdAt": "2026-01-14T09:45:47.713Z",
+  "updatedAt": "2026-01-14T09:45:47.713Z",
+  "childHotels": [],
+  "config": {
+    "id": "333d4e3a-4d6f-41c3-920e-8475ca0119fe",
+    "hotelId": "5a25bc17-9583-4b58-930f-9fa3d491600a",
+    "version": "1.0.0     ",
+    "status": "DRAFT",
+    "createdAt": "2026-01-14T09:45:55.542Z",
+    "updatedAt": "2026-01-14T12:54:44.260Z",
+    "branding": {
+      "logo": "https://images.pexels.com/photos/289586/pexels-photo-289586.jpeg",
+      "primaryColor": "#0055AA",
+      "secondaryColor": "#22AAFF",
+      "backgroundColor": "#FFFFFF",
+      "fontFamily": "Inter",
+      "splashImage": "https://images.pexels.com/photos/2531237/pexels-photo-2531237.jpeg"
+    },
+    "navigation": {
+      "type": "bottom",
+      "items": [
+        {
+          "id": "home",
+          "icon": "home",
+          "label": "Home",
+          "route": "/home",
+          "visible": true
+        },
+        {
+          "id": "rooms",
+          "icon": "bed",
+          "label": "Rooms",
+          "route": "/rooms",
+          "visible": true
+        },
+        {
+          "id": "about",
+          "icon": "info",
+          "label": "About",
+          "route": "/about",
+          "visible": true
+        },
+        {
+          "id": "contact",
+          "icon": "call",
+          "label": "Contact",
+          "route": "/contact",
+          "visible": true
+        },
+        {
+          "id": "offers",
+          "icon": "local_offer",
+          "label": "Offers",
+          "route": "/offers",
+          "visible": false
+        },
+        {
+          "id": "myBookings",
+          "icon": "planning",
+          "label": "My Bookings",
+          "route": "/mybookings",
+          "visible": true
+        }
+      ]
+    },
+    "gallery": {
+      "items": [
+        {
+          "url": "https://orienthg.com/wp-content/uploads/2025/09/Kids-Area.jpg",
+          "type": "image",
+          "caption": "Kids area"
+        },
+        {
+          "url": "https://orienthg.com/wp-content/uploads/2025/09/GYM.jpg",
+          "type": "image",
+          "caption": "Gym"
+        },
+        {
+          "url": "https://orienthg.com/wp-content/uploads/2025/09/SPA-Wellness.jpg",
+          "type": "image",
+          "caption": "Wellness & spa"
+        },
+        {
+          "url": "https://orienthg.com/wp-content/uploads/2025/09/Games-Room.jpg",
+          "type": "image",
+          "caption": "Games room"
+        },
+        {
+          "url": "https://orienthg.com/wp-content/uploads/2025/09/Aqua-Park.jpg",
+          "type": "image",
+          "caption": "Water park"
+        }
+      ]
+    },
+    "home": {
+      "sections": [
+        {
+          "data": {
+            "cta": {
+              "label": "Book Now",
+              "route": "/rooms"
+            },
+            "image": "http://res.cloudinary.com/dv65zmain/image/upload/v1767165101/SwiftRooms-Images/1767165099888-premium_photo-1687960116506-f31f84371838_oqmnip.avif",
+            "title": "Welcome to Horizon Bay City Hotel",
+            "subtitle": "Experience Luxury"
+          },
+          "type": "heroBanner"
+        },
+        {
+          "data": {
+            "items": [
+              {
+                "icon": "https://cdn-icons-png.flaticon.com/128/2876/2876838.png",
+                "label": "Free WiFi"
+              },
+              {
+                "icon": "https://cdn-icons-png.flaticon.com/128/2593/2593966.png",
+                "label": "Television"
+              },
+              {
+                "icon": "https://cdn-icons-png.flaticon.com/128/17186/17186731.png",
+                "label": "Mini Bar"
+              },
+              {
+                "icon": "https://cdn-icons-png.flaticon.com/128/17186/17186731.png",
+                "label": "Mini Bar"
+              },
+              {
+                "icon": "https://cdn-icons-png.flaticon.com/128/17186/17186731.png",
+                "label": "Mini Bar"
+              },
+              {
+                "icon": "star",
+                "label": "New Highlight"
+              }
+            ]
+          },
+          "type": "highlights"
+        },
+        {
+          "data": {
+            "rooms": [
+              {
+                "id": "1",
+                "name": "Sea View Executive Room",
+                "image": "http://res.cloudinary.com/dv65zmain/image/upload/v1767165377/SwiftRooms-Images/1767165375609-photo-1505693416388-ac5ce068fe85_scmx6q.avif"
+              },
+              {
+                "id": "1768386013612",
+                "name": "New RoomPremium Oceanfront Suite",
+                "image": "http://res.cloudinary.com/dv65zmain/image/upload/v1767173626/SwiftRooms-Images/1767173625018-download_uvmkkr.jpg"
+              },
+              {
+                "id": "1768386051229",
+                "name": "New RoomLove Nest Suite",
+                "image": "http://res.cloudinary.com/dv65zmain/image/upload/v1767177123/SwiftRooms-Images/1767177121373-pexels-jvdm-1454806_auya0f.jpg"
+              }
+            ]
+          },
+          "type": "featuredRooms"
+        },
+        {
+          "data": {
+            "images": [
+              "http://res.cloudinary.com/dv65zmain/image/upload/v1767177123/SwiftRooms-Images/1767177121373-pexels-jvdm-1454806_auya0f.jpg",
+              "http://res.cloudinary.com/dv65zmain/image/upload/v1767177508/SwiftRooms-Images/1767177506777-bedroom-background-zoom-calls_52683-95239_qsnedy.avif",
+              "http://res.cloudinary.com/dv65zmain/image/upload/v1767173626/SwiftRooms-Images/1767173625018-download_uvmkkr.jpg",
+              "http://res.cloudinary.com/dv65zmain/image/upload/v1767165377/SwiftRooms-Images/1767165375609-photo-1505693416388-ac5ce068fe85_scmx6q.avif"
+            ]
+          },
+          "type": "galleryPreview"
+        }
+      ]
+    },
+    "restaurants": [
+      {
+        "name": "Main Casual Dining",
+        "type": "Casual",
+        "description": "Fine restaurant with multi-cuisine.",
+        "timings": [
+          {
+            "meal": "Breakfast",
+            "from": "10:00",
+            "to": "12:00"
+          }
+        ],
+        "menuUrl": "",
+        "averageCostForTwo": 12000,
+        "reservationRequired": false,
+        "includedInMealPlans": [],
+        "images": [
+          "https://images.unsplash.com/photo-1652235192095-c252577b938a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fHJlc3R1cmFudHN8ZW58MHx8MHx8fDA%3D",
+          "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmVzdHVyYW50c3xlbnwwfHwwfHx8MA%3D%3D"
+        ],
+        "isActive": true
+      },
+      {
+        "name": "Main Casual Dining",
+        "type": "Casual",
+        "description": "Fine restaurant with multi-cuisine.",
+        "timings": [
+          {
+            "meal": "Breakfast",
+            "from": "10:00",
+            "to": "12:00"
+          }
+        ],
+        "menuUrl": "",
+        "averageCostForTwo": 12000,
+        "reservationRequired": false,
+        "includedInMealPlans": [],
+        "images": [
+          "https://images.unsplash.com/photo-1652235192095-c252577b938a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fHJlc3R1cmFudHN8ZW58MHx8MHx8fDA%3D",
+          "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmVzdHVyYW50c3xlbnwwfHwwfHx8MA%3D%3D"
+        ],
+        "isActive": true
+      }
+    ],
+    "amenities": [
+      {
+        "icon": "https://cdn-icons-png.flaticon.com/128/75/75905.png",
+        "label": "Car Parking"
+      },
+      {
+        "icon": "https://cdn-icons-png.flaticon.com/128/837/837326.png",
+        "label": "Spa"
+      },
+      {
+        "icon": "https://cdn-icons-png.flaticon.com/128/562/562678.png",
+        "label": "Restaurant"
+      },
+      {
+        "icon": "https://cdn-icons-png.flaticon.com/128/2564/2564349.png",
+        "label": "Bar"
+      }
+    ],
+    "about": {
+      "title": "About Horizon Bay City Hotel",
+      "description": "Horizon Bay City Hotel is a contemporary waterfront hotel located in Mumbai, offering elegant sea-view rooms, rooftop dining, modern business facilities, and excellent connectivity to commercial hubs and tourist attractions. Ideal for business travelers, couples, and urban leisure stays.",
+      "images": [
+        "http://res.cloudinary.com/dv65zmain/image/upload/v1767165101/SwiftRooms-Images/1767165099888-premium_photo-1687960116506-f31f84371838_oqmnip.avif",
+        "http://res.cloudinary.com/dv65zmain/image/upload/v1767165102/SwiftRooms-Images/1767165099888-photo-1608429835892-30be51ea4d6c_fglpc9.avif"
+      ]
+    },
+    "policies": {
+      "checkIn": "12:00 PM",
+      "checkOut": "10:00 AM",
+      "cancellation": "",
+      "petPolicy": "Only Dogs are allowed.",
+      "smokingPolicy": "No smoking."
+    },
+    "contact": {
+      "email": "info@royalcontinentalhotels.com",
+      "phone": "+97142035000",
+      "mapUrl": "https://www.google.com/maps/search/P.O.+Box+182166,+Deira,+Dubai,+UAE/@25.2690981,55.2844034,13z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "address": "P.O. Box 182166, Deira, Dubai, UAE",
+      "latitude": 25.2690981,
+      "longitude": 55.2844034
+    },
+    "footer": {
+      "links": [],
+      "social": {
+        "Youtube": "https://www.youtube.com/@royalcontinentalhotels3892/videos",
+        "Facebook": "https://www.facebook.com/RoyalContinentalHotels/",
+        "LinkedIn": "https://www.linkedin.com/company/royalcontinentalhoteldubai",
+        "Instagram": "https://www.instagram.com/royalcontinentaldubai/?hl=en"
+      },
+      "copyright": "© Copyright Royal Continental Hotel Dubai"
+    },
+    "extranet": {
+      "url": "https://hotel.swiftrooms.ai/api/v1",
+      "apiKey": ""
+    }
+  }
+}
